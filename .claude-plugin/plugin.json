@@ -1,0 +1,12 @@
+{
+  "name": "korean-tech-writing",
+  "version": "0.1.0",
+  "description": "한국어 기술 글의 문장 규칙. LLM이 자주 만드는 틀과 번역투를 나쁜 예와 좋은 예로 정리한 skill.",
+  "author": {
+    "name": "Woojin Song",
+    "url": "https://github.com/song1900"
+  },
+  "repository": "https://github.com/song1900/korean-tech-writing",
+  "license": "MIT",
+  "keywords": ["korean", "technical-writing", "translationese", "llm", "번역투"]
+}

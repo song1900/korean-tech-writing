@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "korean-tech-writing",
+  "description": "한국어 기술 글의 문장 규칙. LLM이 자주 만드는 틀과 번역투를 나쁜 예와 좋은 예로 정리한 skill.",
+  "owner": {
+    "name": "Woojin Song",
+    "url": "https://github.com/song1900"
+  },
+  "plugins": [
+    {
+      "name": "korean-tech-writing",
+      "description": "한국어 기술 글의 문장 규칙. LLM이 자주 만드는 틀과 번역투를 나쁜 예와 좋은 예로 정리한 skill.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}
